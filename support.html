@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Support · Subway Safe</title>
+    <meta name="description" content="Help and support for Subway Safe, the anonymous subway rider awareness app." />
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #f6f8fa;
+        color: #1d2833;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+      a { color: #0b3d91; }
+      header { background: #0b1628; color: #fff; padding: 20px 24px; }
+      header .wrap { max-width: 760px; margin: 0 auto; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+      header strong { font-size: 20px; letter-spacing: 0.2px; }
+      header .mark { width: 34px; height: 34px; border-radius: 8px; background: #a4161a; display: grid; place-items: center; font-weight: 800; }
+      header nav { margin-left: auto; display: flex; gap: 16px; }
+      header nav a { color: #c9d6e8; text-decoration: none; font-weight: 600; font-size: 16px; }
+      header nav a[aria-current="page"] { color: #fff; }
+      main { max-width: 760px; margin: 0 auto; padding: 28px 24px 56px; }
+      h1 { font-size: 32px; line-height: 1.2; margin: 0 0 6px; }
+      h2 { font-size: 22px; margin: 32px 0 8px; }
+      h3 { font-size: 18px; margin: 20px 0 4px; }
+      .updated { color: #5b6773; font-size: 15px; margin-bottom: 24px; }
+      .card { background: #fff; border: 1px solid #d7dee6; border-radius: 14px; padding: 18px 20px; }
+      ul { padding-left: 22px; }
+      li { margin: 6px 0; }
+      .note { background: #fff4d6; border: 1px solid #f2d48a; border-radius: 10px; padding: 12px 14px; color: #6b4300; }
+      .danger { background: #fff5f5; border: 1px solid #e8b4b4; border-radius: 10px; padding: 12px 14px; color: #7a0f12; }
+      footer { max-width: 760px; margin: 0 auto; padding: 0 24px 40px; color: #5b6773; font-size: 14px; }
+      .contact { font-size: 20px; font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <span class="mark" aria-hidden="true">S</span>
+        <strong>Subway Safe</strong>
+        <nav aria-label="Site">
+          <a href="./privacy.html">Privacy</a>
+          <a href="./support.html" aria-current="page">Support</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <h1>Support</h1>
+      <p class="updated">Subway Safe for iOS and Android</p>
+
+      <h2>Quick start</h2>
+      <div class="card">
+        <ul>
+          <li><strong>Map:</strong> colored dots are reports from other riders. Tap a dot to read it. Tap the subway name at the top to change cities or detect the subway you're riding.</li>
+          <li><strong>Report:</strong> choose the station, line, direction, where it happened, and what happened. You can mark a point between stations on the map.</li>
+          <li><strong>History:</strong> all recent anonymous reports, or just yours. Colors fade with age.</li>
+          <li><strong>Settings:</strong> download subways for offline use, replay the intro, clear local data, or delete your account.</li>
+        </ul>
+      </div>
+
+      <h2>Frequently asked</h2>
+
+      <h3>Do I need an account?</h3>
+      <p>
+        No. There is no sign-up, and the app never asks for your name, email, or phone number. An
+        anonymous session identifier is stored on your device for rate limiting.
+      </p>
+
+      <h3>Does it work underground?</h3>
+      <p>
+        Download your subway in <strong>Settings → Offline maps</strong>. A saved subway keeps its map and
+        station list available without signal. Reports you submit offline are queued on your device
+        and sent when you reconnect.
+      </p>
+
+      <h3>How long do reports last?</h3>
+      <p>
+        A report is an active alert for 20 minutes. It stays in the anonymous history view for up to
+        90 days and is then purged.
+      </p>
+
+      <h3>Is my location shared?</h3>
+      <p>
+        No. Your device location is used on the device to find the nearest station and subway. A
+        report includes only the station you chose or the map pin you placed.
+      </p>
+
+      <h3>Can I delete my data?</h3>
+      <p>
+        Yes. <strong>Settings → Clear Local Data</strong> removes queued reports and the local session.
+        <strong>Settings → Delete Account</strong> permanently deletes your anonymous account and the reports
+        you submitted.
+      </p>
+
+      <h3>I moved to another city. How do I switch?</h3>
+      <p>
+        Tap the subway name at the top of the Map screen and choose your city, or tap
+        “Detect the subway I'm riding.” The app remembers your choice.
+      </p>
+
+      <h3>A report is wrong or abusive. What can I do?</h3>
+      <p>
+        Use <strong>Flag / False Report</strong> on the alert card. Reports are hidden after three flags.
+      </p>
+
+      <h2>Emergency</h2>
+      <p class="note">
+        Subway Safe is not an emergency service and alerts are unverified. In an emergency, call or
+        text 911, use a station Help Point, or alert transit staff. The red emergency bar at the top
+        of every screen has Call 911 and Text 911 buttons.
+      </p>
+
+      <h2>Contact us</h2>
+      <p class="contact">
+        <a href="https://github.com/googliang/subway-safe/issues">Open a support issue on GitHub</a>
+      </p>
+      <p>
+        Please include your device model, OS version, and app version. Never include personal
+        information about yourself or anyone else in a public issue.
+      </p>
+
+      <h2>Privacy</h2>
+      <p>Read the full <a href="./privacy.html">Privacy Policy</a>.</p>
+    </main>
+
+    <footer>
+      Subway Safe is an independent app and is not affiliated with any transit agency or city
+      government.
+    </footer>
+  </body>
+</html>
