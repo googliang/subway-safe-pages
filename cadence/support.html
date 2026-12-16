@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadence – Support</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #08080d; color: #f5f5f9;
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    nav { display: flex; gap: 20px; margin-bottom: 40px; font-size: 14px; letter-spacing: .04em; }
+    nav a { color: #9c9cab; text-decoration: none; }
+    nav a:hover { color: #5eead4; }
+    nav .brand { color: #f5f5f9; font-weight: 600; }
+    h1 { font-size: 32px; line-height: 1.15; letter-spacing: -.03em; margin: 0 0 8px; font-weight: 650; }
+    h2 { font-size: 17px; margin: 32px 0 8px; color: #5eead4; font-weight: 600; letter-spacing: .01em; }
+    p, li { color: #c9c9d4; }
+    .muted { color: #9c9cab; font-size: 14px; }
+    a { color: #5eead4; }
+    .card { background: #121219; border: 1px solid #2a2a36; border-radius: 16px; padding: 20px 24px; margin-top: 32px; }
+    details { border-bottom: 1px solid #2a2a36; padding: 14px 0; }
+    details:last-child { border-bottom: 0; }
+    summary { cursor: pointer; font-weight: 550; color: #f5f5f9; }
+    details p { margin: 10px 0 0; }
+    code { background: #1b1b25; padding: 2px 6px; border-radius: 6px; font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <nav>
+    <a class="brand" href="./">Cadence</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html">Support</a>
+  </nav>
+
+  <h1>Support</h1>
+  <p class="muted">Cadence – heart-rate adaptive generative music for iPhone and Android.</p>
+
+  <h2>Getting started</h2>
+  <p>Pick a mode (Calm, Focus or Move), choose whether heart rate should
+  <strong>Match</strong> or <strong>Guide</strong> the music, connect a heart-rate
+  source if you have one, then tap <strong>Start session</strong>.</p>
+
+  <h2>Frequently asked</h2>
+
+  <details>
+    <summary>No heart rate is showing</summary>
+    <p>Make sure your strap or watch is awake and close to the phone, Bluetooth
+    is on, and the app has Bluetooth permission. On iPhone, you can also check
+    Settings → Cadence → Bluetooth. If you use Apple Health or Health Connect,
+    grant heart-rate read access and make sure recent heart-rate data exists.
+    You can always use the manual slider to try the heart-rate features.</p>
+  </details>
+
+  <details>
+    <summary>The music doesn't change with my heart rate</summary>
+    <p>Choose <em>Match</em> or <em>Guide</em> in the Heart rate section.
+    <em>Off</em> keeps the music at the mode's natural tempo. Tempo changes are
+    deliberately smoothed, so give it a few seconds.</p>
+  </details>
+
+  <details>
+    <summary>No sound</summary>
+    <p>Check the in-app volume slider and your phone's media volume. Make sure
+    you have started a session – the player shows a pause button while music is
+    playing.</p>
+  </details>
+
+  <details>
+    <summary>Does it keep playing in the background?</summary>
+    <p>On iPhone the app is configured for background audio, so music can
+    continue with the screen locked. On Android, playback is designed for
+    foreground use with the screen kept awake; reliable background playback
+    (media notification) is planned for a future release.</p>
+  </details>
+
+  <details>
+    <summary>How do I delete my data?</summary>
+    <p>Cadence has no account and stores nothing in the cloud. Settings live on
+    your device and are removed when you uninstall the app. Heart-rate data is
+    never stored.</p>
+  </details>
+
+  <details>
+    <summary>Which devices are supported?</summary>
+    <p>iPhone and iPad (iOS 15 or later), and Android phones and tablets
+    (Android 9 or later). A Bluetooth heart-rate strap is the best live heart-rate
+    source; watches work through Apple Health / Health Connect.</p>
+  </details>
+
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Still stuck? Email
+    <a href="mailto:support@example.com">support@example.com</a> with your phone
+    model, OS version and a short description of the problem. You can also open
+    an issue in the project repository.</p>
+  </div>
+</main>
+</body>
+</html>
